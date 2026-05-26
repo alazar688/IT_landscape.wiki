@@ -1,4 +1,4 @@
-deze wiki gaat alle opdrachten documenteren. 
+deze wiki gaat over alle opdrachten documenteren. 
 
 overzicht van de opdrachten:
 -Docker
