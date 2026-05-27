@@ -49,7 +49,6 @@ docker run = start een container
 ))
 7) docker login –u <username>
 hiermee Log je in op Dockerhub 
-<img width="714" height="63" alt="Schermafbeelding 2025-11-04 131715" src="https://github.com/user-attachments/assets/08a1e19b-e097-4bc2-941e-366021e4ee46" />
 
 8) docker exec <container_id> cat /file.txt
 'docker exec' zorgt ervoor dat je kan werken in een container door comandos te gebruiken dus deze comando toont de inhoud van file.txt dat zich bevind in de container
@@ -70,6 +69,9 @@ Dockerfile
 een Dockerfile is 
 -voorbeeld van een Dockerfile met een duidelijke uitleg van elke regel
 internet moet overeen komen dia 19/25
+
+<img width="785" height="529" alt="image" src="https://github.com/user-attachments/assets/d14ff309-2229-4b4e-baed-675ca151c7cb" />
+
 
 Docker Compose
 -Uitgebreide uitleg van wat Docker Compose is en waarvoor het gebruikt wordt
