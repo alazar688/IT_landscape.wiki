@@ -70,8 +70,6 @@ een Dockerfile is
 -voorbeeld van een Dockerfile met een duidelijke uitleg van elke regel
 internet moet overeen komen dia 19/25
 
-<img width="785" height="529" alt="image" src="https://github.com/user-attachments/assets/d14ff309-2229-4b4e-baed-675ca151c7cb" />
-
 
 Docker Compose
 -Uitgebreide uitleg van wat Docker Compose is en waarvoor het gebruikt wordt
