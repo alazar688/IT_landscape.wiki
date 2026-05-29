@@ -1,6 +1,9 @@
 Inleiding tot jouw gekozen CMS:
 -Korte uitleg over welk CMS je gekozen hebt, en waarom.
+ik heb gekozen voor Drupal omdat het niet heel moeilijk is maar je kunt er goede website mee maken
 -Belangrijkste concepten van jouw CMS, zoals editors, achterliggende programmeertaal, populaire websites die het CMS gebruiken.
+Belangrijkste concepten van Drupal: in Drupal heb je steeds een editor boven je tekst vak om je tekst te editen. in Drupal kun je de talen javascript(voor interactie), css(voor stijelen) en twig gebruiken en drupal is geschreven in PHP en 
+website die Drupel gebruiken zijn: University of Oxford, UNESCO en UNICEF 
 
 Opstart-instructies (met eigen screenshots):
 -Stapsgewijze instructies voor het opstarten van jouw gekozen CMS via Docker.
@@ -17,7 +20,7 @@ hier zijn bronnen waar je naartoe kan gaan als je problemen ondervind bij het op
 https://hub.docker.com/_/drupal, https://www.drupal.org/documentation
 
 Jouw cv pagina:
--Beschrijf welke stappen je ondernomen hebt om jouw cv pagina te maken.
+-Beschrijf welke stappen je ondernomen hebt om jouw cv pagina te maken. ()
 1)
 <img width="1913" height="877" alt="image" src="https://github.com/user-attachments/assets/5da5f27e-d872-4ec5-8c98-358b144bedf4" />
 2)
