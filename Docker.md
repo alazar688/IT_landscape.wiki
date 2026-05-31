@@ -105,7 +105,7 @@ een dockerfile is een tekstbestand waar een aplicaties en hun dependencies(de di
 
 
 
-####Docker Compose
+#Docker Compose
 ## wat is Docker Compose is en waarvoor wordt het gebruikt?
 een dockercompose is een tool waarmee je meerdere containers teglijk kunt beheren via 1 YAML-configuratiebestand. dit is handig omdat aplictaties meerdere containers teglijk gebruiken. elke container in een docker compose heet een service en de verzameling van al die services heet een stack.
 dus docker compose word gebruikt voor aplicaties die meerdre containers gebruiken zodat je die makkelijk gebruiken op elke aparaat.
