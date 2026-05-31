@@ -1,42 +1,29 @@
 
-```bash
-
-```
-
-
-
-
-
-een image is het resutaat van een dockerfiile
-
-
-
-
-
-
+# docker
 wat is docker bekonpt?
 het is een platform voor het bouwen, delen en uitvoeren van containers. en containers zijn images die draaien en geisoleerd zijn. 
 
-waarom word het gebruikt?
+## waarom word het gebruikt?
 docker word gebruikt voor verschillende redenen. het zorgt ervoor dat je aplicaties kan gebruiken op verschillende apparaten door images te delen. docker is gebruikt ook minder van de computer dan een virtual machine.
 
-Historische context/ geschiedenis van docker?()
+## geschiedenis van docker?
+docker werd gemaakt door Solomon Hykes in frankrijk bij een bedrijf genaamd dotCloud. docker werd dan gelanceerd in maart 2013. en het was heel groot succes dus het bedrijf dotCloud werd hernoemd naar Docker inc in oktober 2013.
 
-huidige toepassingen?()
-
+## huidige toepassingen?
+docker word gebruikt op verschillende plekken zoals onderwijs voor studenten die het leren. het word ook gebruikt in machine learning, game servers en Internet of Things 
 Stap-voor-stap handleiding voor de installatie van Docker met screenshots?()
 
 
 ## Basis docker commando’s (adhv eigen terminal)
-deze comando maakt een image, de naam van de image is getting-started en '.' is de locatie van de dockerfile waarvan je een iamge wil van maken (in dit geval is dat de huidige map)
+deze comando maakt een image en '.' is de locatie van de dockerfile waarvan je een iamge wil van maken (in dit geval is dat de huidige map)
 ```bash
-docker build –t getting-started .
+docker build –t <imageName> .
 ```
 dit geeft je een overzicht van alle containers die runnen(dit gebruik je als je een container_id wil weten)
 ```bash
 docker ps
 ```
-dit geeft je een overzicht van alle container (dus ook de gene die niet runnen)
+dit geeft je een overzicht van alle containers (dus ook de gene die niet runnen)
 ```bash
 docker ps –all
 ```
@@ -52,29 +39,26 @@ dit stopt en verwijderd de container
 ```bash
 docker rm –f <container_id>
 ```
-
-
 dit upload jouw image naar Docker Hub
 ```bash
 docker push <username>/<image_name>
 ```
 dit download een image van Docker Hub naar je computer
 ```bash
-docker pull
+docker pull <imageName>
 ```
 dit zoekt voor image op dockerhub maar het dauwload het niet
 ```bash
 docker search <image_name>
 ```
-dit start een container
+dit start een container door een image te laten draaien
 ```bash
-docker run
+docker run <image_name>
 ```
 hiermee Log je in op Dockerhub 
 ```bash
 docker login –u <username>
 ```
-
 'docker exec' zorgt ervoor dat je kan werken in een container door comandos te gebruiken dus deze comando toont de inhoud van file.txt dat zich bevind in de container
 ```bash
 docker exec <container_id> cat /file.txt
@@ -93,21 +77,69 @@ docker run -p <host_port>:<container_port> <image_name>
 ```
 
 
+## dit is hoe die comando's kunnen eruit zien in de terminal:
+```bash
+docker ps
+```
+<img width="1737" height="701" alt="image" src="https://github.com/user-attachments/assets/aa29bf7e-cbc3-4c29-8bf7-8856b1ef70ee" />
+```bash
+docker ps –all
+```
+<img width="1711" height="248" alt="image" src="https://github.com/user-attachments/assets/8b776911-3de5-4568-99b1-ae2c28899f53" />
+```bash
+docker rm –f <container_id>
+```
+<img width="1402" height="84" alt="image" src="https://github.com/user-attachments/assets/1791811c-d5c0-49bc-b0de-f18aaaaf27d4" />
+```bash
+docker search <image_name>
+```
+<img width="1363" height="908" alt="image" src="https://github.com/user-attachments/assets/86b0e493-aaa4-4657-b539-6ce78ba5848e" />
 
--Voorbeeldgebruik zelf getype in terminal via screenshot()
 
-
-###Dockerfile
--Duidelijke uitleg wat een Dockerfile is
+# Dockerfile
 ## wat is een dockerfile?
 een dockerfile is een tekstbestand waar een aplicaties en hun dependencies(de dingen die je aplicatie nodig heeft om te werken) inzit.
--voorbeeld van een Dockerfile met een duidelijke uitleg van elke regel()
 
+## dit is een voorbeeld van een docker file met uitleg bij elke regel:
+```bash
+# dit is de iamge die de container gaat gebruiken en de 3.9-slim is de versie van de iamge
+FROM python:3.9-slim
+
+# dit is een werk map die je aanmaakt in de container
+WORKDIR /app
+
+# hier kopieer de inhoud van de app.py file en plaatst het in de werkmap
+COPY app.py .
+
+# dit is het stuk dat als eerste word gelezen als d econtainer opstart
+CMD ["python", "app.py"]
+```
 
 
 # Docker Compose
 ## wat is Docker Compose is en waarvoor wordt het gebruikt?
 een dockercompose is een tool waarmee je meerdere containers teglijk kunt beheren via 1 YAML-configuratiebestand. dit is handig omdat aplictaties meerdere containers teglijk gebruiken. elke container in een docker compose heet een service en de verzameling van al die services heet een stack.
 dus docker compose word gebruikt voor aplicaties die meerdre containers gebruiken zodat je die makkelijk gebruiken op elke aparaat.
--Voorbeeld van een Docker Compose bestand, met uitleg wat er aangemaakt wordt.()
 
+## dit is een voorbeeld van een Docker Compose bestand:
+de drupal service in dit dockercompose bestand start een CMS website op. CMS dat is software waar je makkleijk een sites kan mee maken. en de postgres service is de database waar alles word in opgeslagen.
+```bash
+services:
+
+  drupal:
+    image: drupal:10-apache
+    ports:
+      - 8080:80
+    volumes:
+      - /var/www/html/modules
+      - /var/www/html/profiles
+      - /var/www/html/themes
+      - /var/www/html/sites
+    restart: always
+
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_PASSWORD: example
+    restart: always
+```
