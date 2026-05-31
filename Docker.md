@@ -1,6 +1,6 @@
 
 # docker
-wat is docker bekonpt?
+## wat is docker bekonpt?
 het is een platform voor het bouwen, delen en uitvoeren van containers. en containers zijn images die draaien en geisoleerd zijn. 
 
 ## waarom word het gebruikt?
@@ -11,10 +11,10 @@ docker werd gemaakt door Solomon Hykes in frankrijk bij een bedrijf genaamd dotC
 
 ## huidige toepassingen?
 docker word gebruikt op verschillende plekken zoals onderwijs voor studenten die het leren. het word ook gebruikt in machine learning, game servers en Internet of Things 
-Stap-voor-stap handleiding voor de installatie van Docker met screenshots?()
+Stap-voor-stap handleiding voor de installatie van Docker met screenshots?
 
 
-## Basis docker commando’s (adhv eigen terminal)
+## Basis docker commando’s
 deze comando maakt een image en '.' is de locatie van de dockerfile waarvan je een iamge wil van maken (in dit geval is dat de huidige map)
 ```bash
 docker build –t <imageName> .
@@ -82,14 +82,20 @@ docker run -p <host_port>:<container_port> <image_name>
 docker ps
 ```
 <img width="1737" height="701" alt="image" src="https://github.com/user-attachments/assets/aa29bf7e-cbc3-4c29-8bf7-8856b1ef70ee" />
+
+
 ```bash
 docker ps –all
 ```
 <img width="1711" height="248" alt="image" src="https://github.com/user-attachments/assets/8b776911-3de5-4568-99b1-ae2c28899f53" />
+
+
 ```bash
 docker rm –f <container_id>
 ```
 <img width="1402" height="84" alt="image" src="https://github.com/user-attachments/assets/1791811c-d5c0-49bc-b0de-f18aaaaf27d4" />
+
+
 ```bash
 docker search <image_name>
 ```
