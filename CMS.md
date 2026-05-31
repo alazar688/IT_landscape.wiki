@@ -1,25 +1,25 @@
-Inleiding tot jouw gekozen CMS:
--Korte uitleg over welk CMS je gekozen hebt, en waarom.
+# Inleiding tot mijn CMS:
 ik heb gekozen voor Drupal omdat het niet heel moeilijk is maar je kunt er goede website mee maken
--Belangrijkste concepten van jouw CMS, zoals editors, achterliggende programmeertaal, populaire websites die het CMS gebruiken.
-Belangrijkste concepten van Drupal: in Drupal heb je steeds een editor boven je tekst vak om je tekst te editen. in Drupal kun je de talen javascript(voor interactie), css(voor stijelen) en twig gebruiken en drupal is geschreven in PHP en 
+
+Dit zijn de concepten van Drupal: in Drupal heb je steeds een editor boven je tekst vak om je tekst te editen. je kunt de talen javascript(voor interactie), css(voor stijlen) en twig gebruiken. en drupal is geschreven in PHP.
 website die Drupel gebruiken zijn: University of Oxford, UNESCO en UNICEF 
 
-Opstart-instructies (met eigen screenshots):
--Stapsgewijze instructies voor het opstarten van jouw gekozen CMS via Docker.
+# Drupal Opstart-instructies:
 stap 1) een docker-compose.yaml file maken in Visual studio.
 <img width="609" height="517" alt="image" src="https://github.com/user-attachments/assets/50752383-51bd-49e5-85aa-9f893545597f" />
+
 stap 2) code gebruiken van de drupal documentatie(https://hub.docker.com/_/drupal) voor drupal op te starten.
 <img width="1398" height="868" alt="image" src="https://github.com/user-attachments/assets/088f73cd-601f-4f06-b695-b30bbcd2e019" />
+
 stap 3) de docker-compose opstarten met de comando: docker compose up -d
 <img width="1549" height="625" alt="image" src="https://github.com/user-attachments/assets/d948490e-91fe-4b2b-87e1-e362cf5873a8" />
 
 
--Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het opstartproces.
-hier zijn bronnen waar je naartoe kan gaan als je problemen ondervind bij het opstartproces:
-https://hub.docker.com/_/drupal, https://www.drupal.org/documentation
+# hier zijn bronnen waar je naartoe kan gaan als je problemen ondervind bij het opstartproces:
+-https://hub.docker.com/_/drupal
+-https://www.drupal.org/documentation
 
-Jouw cv pagina:
+# mijn cv pagina die ik gemaakt heb in Drupal:
 -Beschrijf welke stappen je ondernomen hebt om jouw cv pagina te maken. ()
 1)
 <img width="1913" height="877" alt="image" src="https://github.com/user-attachments/assets/5da5f27e-d872-4ec5-8c98-358b144bedf4" />
