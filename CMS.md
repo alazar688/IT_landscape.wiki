@@ -16,8 +16,8 @@ stap 3) de docker-compose opstarten met de comando: docker compose up -d
 
 
 # hier zijn bronnen waar je naartoe kan gaan als je problemen ondervind bij het opstartproces:
--https://hub.docker.com/_/drupal
--https://www.drupal.org/documentation
+- https://hub.docker.com/_/drupal
+- https://www.drupal.org/documentation
 
 # mijn cv pagina die ik gemaakt heb in Drupal:
 -Beschrijf welke stappen je ondernomen hebt om jouw cv pagina te maken. ()
