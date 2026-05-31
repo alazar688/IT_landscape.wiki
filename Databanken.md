@@ -6,9 +6,8 @@ en je hebt geen vooraf gedefinieerd schema nodig.
 en NoSQL databanken kunenn data verdelen over verschillende servers(dit heet distributed architectures) waardoor ze enorme hoeveelheden gegevens kunnen verwerken.
 en een andere voordeel van NoSQL databases is dat er NoSQL databases zijn die geoptimaliseerd zijn voor specifieke datamodellen waardoor bepaalde aplicaties snelheids- en prestatievoordelen krijgen.
 
-## toepassingen van mongoDB:
+# toepassingen van mongoDB:
 MongoDB word gebruikt voor verschillende dingen: gaming, artificial intelligence, mobiele apps en internet of things
-
 
 # dit zijn instructies voor het starten van een MongoDB container met docker:
 1) open een map in visual studio en maak een docker-compose.yml file aan. 
