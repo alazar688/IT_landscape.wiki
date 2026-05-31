@@ -1,4 +1,4 @@
-## Inleiding tot MongoDB
+# Inleiding tot MongoDB
 MongoDB is een NoSQL database waarbij de gegevens niet worden opgeslagen in tabellen en rijen maar in BSON documenten. BSON lijkt hard op JSON. in mongoDB is een document ook vergelijkbaar met een rij. en een een groep docuementen(ook wel collection genoemd) is vergelijkbaar met een tabel.
 
 NoSQL databases hebben verschillende voordelen: Met NoSQL-databases kan je ongestructureerde of semi-gestructureerde gegevens opslaan 
@@ -6,10 +6,10 @@ en je hebt geen vooraf gedefinieerd schema nodig.
 en NoSQL databanken kunenn data verdelen over verschillende servers(dit heet distributed architectures) waardoor ze enorme hoeveelheden gegevens kunnen verwerken.
 en een andere voordeel van NoSQL databases is dat er NoSQL databases zijn die geoptimaliseerd zijn voor specifieke datamodellen waardoor bepaalde aplicaties snelheids- en prestatievoordelen krijgen.
 
-# toepassingen van mongoDB:
+## toepassingen van mongoDB:
 MongoDB word gebruikt voor verschillende dingen: gaming, artificial intelligence, mobiele apps en internet of things
 
-# dit zijn instructies voor het starten van een MongoDB container met docker:
+## dit zijn instructies voor het starten van een MongoDB container met docker:
 1) open een map in visual studio en maak een docker-compose.yml file aan. 
 <img width="1919" height="1013" alt="image" src="https://github.com/user-attachments/assets/fc506854-8ab1-4a53-86a6-3c44f14900bd" />
 2) zet een docker compose code met een beheerssoftware(zoals mongo express) in de file en als je daarmee hulp nodig hebt kun je deze site bezoeken: https://blog.bonneto.ca/posts/docker-mongo/
@@ -19,7 +19,7 @@ MongoDB word gebruikt voor verschillende dingen: gaming, artificial intelligence
 4) en dan kun je via de url "http://localhost:8081/" dit zien
 <img width="1919" height="951" alt="image" src="https://github.com/user-attachments/assets/ce669bc4-f777-41e6-b101-2fe39ceef409" />
 
-# dit zijn voorbeelden van docker commando's voor het beheren van een MongoDB container:
+## dit zijn voorbeelden van docker commando's voor het beheren van een MongoDB container:
 dit zijn voorbeelden van docker commando's voor het beheren van een MongoDB container:
 deze comando gaat in je container, en dan kun je daar comandos ingeven.
 1) docker exec -it <containernaam> mongosh --username <yourUserNam> --password <yourPassword>
