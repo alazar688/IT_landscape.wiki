@@ -1,7 +1,7 @@
 # Inleiding tot mijn CMS:
 ik heb gekozen voor Drupal omdat het niet heel moeilijk is maar je kunt er goede website mee maken
 
-Dit zijn de concepten van Drupal: in Drupal heb je steeds een editor boven je tekst vak om je tekst te editen. je kunt de talen javascript(voor interactie), css(voor stijlen) en twig gebruiken. en drupal is geschreven in PHP.
+in Drupal heb je verschillende belangerijke concepten: in Drupal heb je steeds een editor boven je tekst vak om je tekst te editen. je kunt de talen javascript(voor interactie), css(voor stijlen) en twig gebruiken. en drupal is geschreven in PHP.
 website die Drupel gebruiken zijn: University of Oxford, UNESCO en UNICEF 
 
 # Drupal Opstart-instructies:
@@ -19,15 +19,16 @@ stap 3) de docker-compose opstarten met de comando: docker compose up -d
 - https://hub.docker.com/_/drupal
 - https://www.drupal.org/documentation
 
+
 # mijn cv pagina die ik gemaakt heb in Drupal:
--Beschrijf welke stappen je ondernomen hebt om jouw cv pagina te maken. ()
-1)
+dit is hoe ik een basis tekst heb gemaakt voor mijn website
+1) eerst klik je op content
 <img width="1913" height="877" alt="image" src="https://github.com/user-attachments/assets/5da5f27e-d872-4ec5-8c98-358b144bedf4" />
-2)
+2) dan klik je op add content
 <img width="1918" height="867" alt="image" src="https://github.com/user-attachments/assets/3ecffa1d-5b84-4713-a811-09685b2af465" />
-3) 
+3) dan pak je basic page
 <img width="1917" height="883" alt="image" src="https://github.com/user-attachments/assets/ea4edb91-290f-44cd-a693-a2341a9160bd" />
-4)
+4) dan vul je een titel en een body in, de body is de tekst die je gaat zien
 <img width="1919" height="891" alt="image" src="https://github.com/user-attachments/assets/395bd1c6-4089-4410-90d1-6c4517c40787" />
 
 # je kunt op deze manier een custom thema toevoegen:
