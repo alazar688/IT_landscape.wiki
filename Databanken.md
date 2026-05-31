@@ -64,4 +64,14 @@ dit is hoe je een database maakt in mongoDB:
 
 Beheer
 -Uitleg van basisbeheersacties zoals het maken van back-ups, schaalbaarheid, ...
+je kunt met deze comando een backup maken van je database in de backupBestandsnaam die je doorgeeft.
+docker exec <containerNaam> sh -c 'mongodump --archive' > <backupBestandsnaam>
+
+deze comando zet je backup terug in de database
+docker exec -i <containerNaam> sh -c 'mongorestore --archive' < <backupBestandsnaam>
+
+schaalbaarheid is het vermogen om groeien samen met de groeiende vraag
+en mongoDB heeft 2 manieren om een goede schaalbaarheid te hebben: er is verticaal schalen en horizontaal schalen. verticaal schalen is het sterker maken van je server door hardware toe te voegen en horizintaal schalen is het verspreiden van je data door meerdere servers
+
 -Gebruik van docker volumes voor persistente opslag
+als je je container verwijderd, verwijder je ook alle data die erin zat zoals de data in je data base. daarom moet je volumes gebruiken voor je data op te slaan zelfs als je je container verwijderd.
