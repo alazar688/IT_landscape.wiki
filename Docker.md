@@ -1,8 +1,7 @@
 
-
-'''bash
-console.WriteLIne();
-'''
+```bash
+docker compose up -d
+```
 
 een image is het resutaat van een dockerfiile
 
