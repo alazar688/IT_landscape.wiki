@@ -1,18 +1,16 @@
-Inleiding tot MongoDB
--Korte uitleg over MongoDB en de voordelen van een NoSQL database()
-MongoDB is een NoSQL database waarbij de gegevens niet worden opgeslagen in tabellen en rijen maar in BSON documenten. BSON lijkt hard JSON.in mongoDB is een document ook vergelijkbaar met een rij. en een een groep docuementen(ook wel collection genoemd) is vergelijkbaar met een tabel.
+## Inleiding tot MongoDB
+MongoDB is een NoSQL database waarbij de gegevens niet worden opgeslagen in tabellen en rijen maar in BSON documenten. BSON lijkt hard op JSON. in mongoDB is een document ook vergelijkbaar met een rij. en een een groep docuementen(ook wel collection genoemd) is vergelijkbaar met een tabel.
 
 NoSQL databases hebben verschillende voordelen: Met NoSQL-databases kan je ongestructureerde of semi-gestructureerde gegevens opslaan 
 en je hebt geen vooraf gedefinieerd schema nodig.
 en NoSQL databanken kunenn data verdelen over verschillende servers(dit heet distributed architectures) waardoor ze enorme hoeveelheden gegevens kunnen verwerken.
 en een andere voordeel van NoSQL databases is dat er NoSQL databases zijn die geoptimaliseerd zijn voor specifieke datamodellen waardoor bepaalde aplicaties snelheids- en prestatievoordelen krijgen.
--Praktische toepassingen van MongoDB
+
+## toepassingen van mongoDB:
 MongoDB word gebruikt voor verschillende dingen: gaming, artificial intelligence, mobiele apps en internet of things
 
 
-Installatie (met eigen screenshots!)
--Gedetailleerde instructies voor het starten van een MongoDB container met docker
-dit is hoe je de MongoDB container start met docker:
+# dit zijn instructies voor het starten van een MongoDB container met docker:
 1) open een map in visual studio en maak een docker-compose.yml file aan. 
 <img width="1919" height="1013" alt="image" src="https://github.com/user-attachments/assets/fc506854-8ab1-4a53-86a6-3c44f14900bd" />
 2) zet een docker compose code met een beheerssoftware(zoals mongo express) in de file en als je daarmee hulp nodig hebt kun je deze site bezoeken: https://blog.bonneto.ca/posts/docker-mongo/
@@ -22,7 +20,7 @@ dit is hoe je de MongoDB container start met docker:
 4) en dan kun je via de url "http://localhost:8081/" dit zien
 <img width="1919" height="951" alt="image" src="https://github.com/user-attachments/assets/ce669bc4-f777-41e6-b101-2fe39ceef409" />
 
--Voorbeelden van docker commando's voor het beheren van een MongoDB container
+# dit zijn voorbeelden van docker commando's voor het beheren van een MongoDB container:
 dit zijn voorbeelden van docker commando's voor het beheren van een MongoDB container:
 deze comando gaat in je container, en dan kun je daar comandos ingeven.
 1) docker exec -it <containernaam> mongosh --username <yourUserNam> --password <yourPassword>
@@ -49,8 +47,7 @@ hiermee kun je containers zoals de mongodb containers stoppen en starten
 
 
 
--Bijkomendse installatie van een beheerssoftware met behulp van docker (+ het gebruik ervan)()
-dit is hoe je een database maakt in mongoDB:
+## dit is hoe je een database maakt in mongoDB:
 1) vul een naam in voor je database en klik dan op create database
 <img width="1914" height="891" alt="image" src="https://github.com/user-attachments/assets/7a803017-e64e-4f8e-855f-c51ffcfcccc3" />
 2) en dan klik je op je database die je hebt aangemaakt en dan vul je een naam in voor je collection en klik je op create collection
@@ -62,16 +59,17 @@ dit is hoe je een database maakt in mongoDB:
 
 
 
-Beheer
--Uitleg van basisbeheersacties zoals het maken van back-ups, schaalbaarheid, ...
+# Beheer
+## backup
 je kunt met deze comando een backup maken van je database in de backupBestandsnaam die je doorgeeft.
 docker exec <containerNaam> sh -c 'mongodump --archive' > <backupBestandsnaam>
 
 deze comando zet je backup terug in de database
 docker exec -i <containerNaam> sh -c 'mongorestore --archive' < <backupBestandsnaam>
 
-schaalbaarheid is het vermogen om groeien samen met de groeiende vraag
+## schaalbaarheid
+schaalbaarheid is het vermogen om te groeien samen met de groeiende vraag
 en mongoDB heeft 2 manieren om een goede schaalbaarheid te hebben: er is verticaal schalen en horizontaal schalen. verticaal schalen is het sterker maken van je server door hardware toe te voegen en horizintaal schalen is het verspreiden van je data door meerdere servers
 
--Gebruik van docker volumes voor persistente opslag
+## docker volumes 
 als je je container verwijderd, verwijder je ook alle data die erin zat zoals de data in je data base. daarom moet je volumes gebruiken voor je data op te slaan zelfs als je je container verwijderd.
