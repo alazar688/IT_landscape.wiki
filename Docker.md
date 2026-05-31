@@ -2,7 +2,6 @@
 ```bash
 docker compose up -d
 ```
-
 een image is het resutaat van een dockerfiile
 
 een dockerfile is een tekstbestand waar een aplicaties en hun dependencies inzit.
