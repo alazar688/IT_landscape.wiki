@@ -4,10 +4,8 @@
 ```
 
 
-een dockercompose is een tool waarmee je meerdere containers teglijk kunt beheren via 1 YAML-configuratiebestand. dit is handig omdat aplictaties meerdere containers teglijk gebruiken. elke container in een docker compose heet een service en de verzameling van al die services heet een stack.
-((
-Docker Compose maakt het gemakkelijk om de configuratie van je applicatie te definiëren en te beheren met behulp van een eenvoudige YAML-syntax. Voor lokale ontwikkeling is Docker Compose ook heel sterk: het maakt het gemakkelijk om je applicatie lokaal te ontwikkelen en te testen door alle benodigde services in containers uit te voeren. Docker Compose maakt het ook gemakkelijk om je applicatie te implementeren op elke Docker-compatibele omgeving, of het nu gaat om lokale ontwikkelmachines, staging- of test-omgevingen of productieclusters.
-))
+
+
 
 een image is het resutaat van een dockerfiile
 
@@ -29,32 +27,32 @@ huidige toepassingen?()
 Stap-voor-stap handleiding voor de installatie van Docker met screenshots?()
 
 
-Basiscommando’s (adhv eigen terminal)
--De essentiële Dockercommando's
+## Basis docker commando’s (adhv eigen terminal)
+deze comando maakt een image, de naam van de image is getting-started en '.' is de locatie van de dockerfile waarvan je een iamge wil van maken (in dit geval is dat de huidige map)
 ```bash
 docker build –t getting-started .
 ```
-deze comando maakt een image, de naam van de image is getting-started en '.' is de locatie van de dockerfile waarvan je een iamge wil van maken (in dit geval is dat de huidige map)
+dit geeft je een overzicht van alle containers die runnen(dit gebruik je als je een container_id wil weten)
 ```bash
 docker ps
 ```
-dit geeft je een overzicht van alle containers die runnen(dit gebruik je als je een container_id wil weten)
+dit geeft je een overzicht van alle container (dus ook de gene die niet runnen)
 ```bash
 docker ps –all
 ```
-dit geeft je een overzicht van alle container (dus ook de gene die niet runnen)
+dit stopt de container met die id
 ```bash
 docker stop <container_id>
 ```
-dit stopt de container met die id
+dit verwijderd de container met die id (maar de container mag niet draaien)
 ```bash
 docker rm <container_id> 
 ```
-dit verwijderd de container met die id (maar de container mag niet draaien)
+dit stopt en verwijderd de container
 ```bash
 docker rm –f <container_id>
 ```
-dit stopt en verwijderd de container
+
 
 dit upload jouw image naar Docker Hub
 ```bash
@@ -99,7 +97,7 @@ docker run -p <host_port>:<container_port> <image_name>
 -Voorbeeldgebruik zelf getype in terminal via screenshot()
 
 
-Dockerfile
+###Dockerfile
 -Duidelijke uitleg wat een Dockerfile is
 ## wat is een dockerfile?
 een dockerfile is een tekstbestand waar een aplicaties en hun dependencies(de dingen die je aplicatie nodig heeft om te werken) inzit.
@@ -107,7 +105,9 @@ een dockerfile is een tekstbestand waar een aplicaties en hun dependencies(de di
 
 
 
-Docker Compose
--Uitgebreide uitleg van wat Docker Compose is en waarvoor het gebruikt wordt
+###Docker Compose
+## wat is Docker Compose is en waarvoor wordt het gebruikt?
+een dockercompose is een tool waarmee je meerdere containers teglijk kunt beheren via 1 YAML-configuratiebestand. dit is handig omdat aplictaties meerdere containers teglijk gebruiken. elke container in een docker compose heet een service en de verzameling van al die services heet een stack.
+dus docker compose word gebruikt voor aplicaties die meerdre containers gebruiken zodat je die makkelijk gebruiken op elke aparaat.
 -Voorbeeld van een Docker Compose bestand, met uitleg wat er aangemaakt wordt.()
 
