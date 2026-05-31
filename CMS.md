@@ -55,7 +55,7 @@ ik heb de module "layout builder" geinstalleerd en dit is hoe je dat doet:
 <img width="1919" height="875" alt="image" src="https://github.com/user-attachments/assets/cbaa6a30-9fa5-4a37-b89c-b358d69cbc97" />
 2) en dan klik je op manage fields bij de content waarvan je nieuwe fileds wilt van hebben
 <img width="1906" height="875" alt="image" src="https://github.com/user-attachments/assets/5f1342cb-aeed-4dff-901c-047b5c145e42" />
-3) en dan klik je op crete new field en daarna klik je alles aan wat je wilt hebben en op het einde klik je op 
+3) en dan klik je op crete new field en daarna klik je alles aan wat je wilt hebben
 <img width="1904" height="805" alt="image" src="https://github.com/user-attachments/assets/147f4489-cc74-4545-95d6-56ab94b2932c" />
 
 
