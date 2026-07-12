@@ -30,4 +30,11 @@ je geeft de naam van het yaml bestand en het beginnen met .github/workflows en e
 
 
 
+je kunt de pipeline testen door een aanpaassing te maken in je main
+je kunt een redme toevoegen
+<img width="1909" height="891" alt="image" src="https://github.com/user-attachments/assets/28bf2caf-6cc3-4ba0-811e-83560ed58fdf" />
+na het toevoegen kun je bij actions zen dat het gelukt is 
+<img width="955" height="440" alt="image" src="https://github.com/user-attachments/assets/e486cc85-27fe-4393-ad0c-a3e6d74e6759" />
+
+
 
