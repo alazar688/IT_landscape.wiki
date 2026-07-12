@@ -26,7 +26,8 @@ klik op create new file onder add file
 
 ## Create and publish a Docker image
 je geeft de naam van het yaml bestand en het beginnen met .github/workflows en eindigen met .yml en je vult de code in en dan klik je op commit changes(voor meer informatie: https://docs.github.com/en/actions/tutorials/publish-packages/publish-docker-images#publishing-images-to-github-packages en https://docs.github.com/en/actions/concepts/workflows-and-actions/workflows) en dan klik je op de popup daarna ook op commit changes
-<img width="956" height="443" alt="image" src="https://github.com/user-attachments/assets/6641406e-f02e-41e1-b968-a7d7b9805717" />
+<img width="959" height="445" alt="image" src="https://github.com/user-attachments/assets/8898acfe-b7ca-408c-be77-7448da7c4010" />
+
 
 
 
