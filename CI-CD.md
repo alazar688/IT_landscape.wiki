@@ -8,3 +8,24 @@ Continuous Delivery/Deployment is de code klaarzetten(Release) dan de versie uit
 
 door CD worden nieuwe versies van een applicatie sneller uitgebracht. je krijgt sneller feedback bij fouten. en het is betrouwbaarder omdat alles automatisch gebeurt met dezelfde systeem. en de kwaliteit van de applicatie is hoger.
 
+
+## code in mijn github repo zetten:
+klik op uploading an existing file
+<img width="959" height="438" alt="image" src="https://github.com/user-attachments/assets/2ad6fa1c-6adb-4650-8af5-570c91a7a2e8" />
+
+sleep u code in het scherm dat geopend is
+<img width="959" height="440" alt="image" src="https://github.com/user-attachments/assets/b645ca08-ca42-4c70-9cd4-1fbb09f6c37a" />
+
+dan schrijf je een massaege en druk je op commit changes
+<img width="958" height="445" alt="image" src="https://github.com/user-attachments/assets/ea333284-b20d-4d00-8112-b342ee9308e7" />
+
+
+klik op create new file onder add file
+<img width="959" height="436" alt="image" src="https://github.com/user-attachments/assets/8681bcc6-fcc7-4162-b7c0-f7a476674f7a" />
+
+
+## Create and publish a Docker image
+je geeft de naam van het yaml bestand en het beginnen met .github/workflows en je vult de code in en dan klik je op commit changes(voor meer informatie: https://docs.github.com/en/actions/tutorials/publish-packages/publish-docker-images#publishing-images-to-github-packages en https://docs.github.com/en/actions/concepts/workflows-and-actions/workflows) en dan klik je op de popup daarna ook op commit changes
+<img width="1903" height="847" alt="image" src="https://github.com/user-attachments/assets/4a8d6de0-f11e-4602-9483-c94363b51ceb" />
+
+
