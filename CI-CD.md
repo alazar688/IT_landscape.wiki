@@ -27,7 +27,7 @@ dan schrijf je een massaege en druk je op commit changes
 klik op create new file onder add file
 <img width="959" height="436" alt="image" src="https://github.com/user-attachments/assets/8681bcc6-fcc7-4162-b7c0-f7a476674f7a" />
 
-je geeft de naam van het yaml bestand en het moet beginnen met .github/workflows en eindigen met .yml en je vult de code in en dan klik je op commit changes en dan klik je op de popup op commit changes
+je geeft de naam van het yaml bestand en het moet beginnen met .github/workflows omdat Github alleen in die map naar workflows zoekt en de naam moet eindigen met .yml en je vult de code in en dan klik je op commit changes en dan klik je op de popup op commit changes.
 voor meer informatie:
 * https://docs.github.com/en/actions/tutorials/publish-packages/publish-docker-images#publishing-images-to-github-packages
 * https://docs.github.com/en/actions/concepts/workflows-and-actions/workflows
