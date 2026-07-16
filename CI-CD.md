@@ -23,12 +23,13 @@ dan schrijf je een massaege en druk je op commit changes
 <img width="958" height="445" alt="image" src="https://github.com/user-attachments/assets/ea333284-b20d-4d00-8112-b342ee9308e7" />
 
 
+## Create and publish a Docker image
 klik op create new file onder add file
 <img width="959" height="436" alt="image" src="https://github.com/user-attachments/assets/8681bcc6-fcc7-4162-b7c0-f7a476674f7a" />
 
-
-## Create and publish a Docker image
-je geeft de naam van het yaml bestand en het beginnen met .github/workflows en eindigen met .yml en je vult de code in en dan klik je op commit changes(voor meer informatie: https://docs.github.com/en/actions/tutorials/publish-packages/publish-docker-images#publishing-images-to-github-packages en https://docs.github.com/en/actions/concepts/workflows-and-actions/workflows) en dan klik je op de popup daarna ook op commit changes
+je geeft de naam van het yaml bestand en het moet beginnen met .github/workflows en eindigen met .yml en je vult de code in en dan klik je op commit changes en dan klik je op de popup daarna ook op commit changes
+* https://docs.github.com/en/actions/tutorials/publish-packages/publish-docker-images#publishing-images-to-github-packages
+* https://docs.github.com/en/actions/concepts/workflows-and-actions/workflows
 <img width="959" height="445" alt="image" src="https://github.com/user-attachments/assets/8898acfe-b7ca-408c-be77-7448da7c4010" />
 
 
