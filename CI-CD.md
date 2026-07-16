@@ -1,9 +1,11 @@
 # wat is CI/CD en wat zijn de voordelen?
-CI staat voor Continuous Integration en CD staat voor Continuous Delivery/Deployment. 
+CI staat voor Continuous Integration en CD staat voor Continuous Delivery/Deployment.
+## CI
 Continuous Integration is dat er Regelmatige code word gepushet en dat er dan elke keer Automatische builds en automaische tests zijn.
 
-de voordelen van Continuous Integration is dat je snel fouten kan opsporen omdat je steeds de code tests doet. een ander voordeel is dat de merg conficten minder groot zijn omdat je vaak pushed.
+de voordelen van Continuous Integration is dat je snel fouten kan opsporen omdat je steeds de code tests doet. een ander voordeel is dat de merg conficten minder groot zijn omdat je vaak pushed. je bespaart ook tijd omdat de builds en tests automaisch zijn.
 
+## CD
 Continuous Delivery/Deployment is de code klaarzetten(Release) dan de versie uitrollen naar de gebruikers(Deploy) en dan draait applicatie en wordt het beheerd(Operate) en dan word de werking van de aplicatie gecontroleerd(Monitor)
 
 door CD worden nieuwe versies van een applicatie sneller uitgebracht. je krijgt sneller feedback bij fouten. en het is betrouwbaarder omdat alles automatisch gebeurt met dezelfde systeem. en de kwaliteit van de applicatie is hoger.
