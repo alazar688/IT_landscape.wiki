@@ -11,6 +11,7 @@ Continuous Delivery/Deployment is de code klaarzetten(Release) dan de versie uit
 door CD worden nieuwe versies van een applicatie sneller uitgebracht. je krijgt sneller feedback bij fouten. en het is betrouwbaarder omdat alles automatisch gebeurt met dezelfde systeem. en de kwaliteit van de applicatie is hoger.
 
 
+# een CI/CD pipeline opzetten met github
 ## code in mijn github repo zetten:
 klik op uploading an existing file
 <img width="959" height="438" alt="image" src="https://github.com/user-attachments/assets/2ad6fa1c-6adb-4650-8af5-570c91a7a2e8" />
