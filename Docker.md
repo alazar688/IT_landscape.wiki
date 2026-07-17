@@ -28,11 +28,11 @@ dit geeft je een overzicht van alle containers (dus ook de gene die niet runnen)
 ```bash
 docker ps –all
 ```
-dit stopt de container met die id
+dit stopt de container met de doorgegeven container id
 ```bash
 docker stop <container_id>
 ```
-dit verwijderd de container met die id (maar de container mag niet draaien)
+dit verwijderd de container met de doorgegeven container id (maar de container mag niet draaien)
 ```bash
 docker rm <container_id> 
 ```
@@ -56,7 +56,7 @@ dit start een container door een image te laten draaien
 ```bash
 docker run <image_name>
 ```
-hiermee Log je in op Dockerhub 
+hiermee log je in op Dockerhub 
 ```bash
 docker login –u <username>
 ```
@@ -68,7 +68,7 @@ dit maakt een volume
 ```bash
 docker volume create <volume_name>
 ```
-dit toon al je lokale images
+dit toont al je lokale images
 ```bash
 docker images
 ```
