@@ -1,18 +1,19 @@
 
 # docker
-## wat is docker bekonpt?
+## wat is docker beknopt?
 het is een platform voor het bouwen, delen en uitvoeren van containers. en containers zijn images die draaien en geisoleerd zijn. 
 
 ## waarom word het gebruikt?
-docker word gebruikt voor verschillende redenen. het zorgt ervoor dat je aplicaties kan gebruiken op verschillende apparaten door images te delen. docker is gebruikt ook minder van de computer dan een virtual machine.
+docker word gebruikt voor verschillende redenen. het zorgt ervoor dat je aplicaties kan gebruiken op verschillende apparaten door images te delen. docker is ook gebruikt omdat het minder van de computer gebruikt dan een virtual machine.
 
 ## geschiedenis van docker?
-docker werd gemaakt door Solomon Hykes in frankrijk bij een bedrijf genaamd dotCloud. docker werd dan gelanceerd in maart 2013. en het was heel groot succes dus het bedrijf dotCloud werd hernoemd naar Docker inc in oktober 2013.
+docker werd gemaakt door Solomon Hykes in Frankrijk bij een bedrijf genaamd dotCloud. docker werd dan gelanceerd in maart 2013. en het was een heel groot succes dus het bedrijf dotCloud werd hernoemd naar Docker inc in oktober 2013.
 
 ## huidige toepassingen?
 docker word gebruikt op verschillende plekken zoals onderwijs voor studenten die het leren. het word ook gebruikt in machine learning, game servers en Internet of Things 
-Stap-voor-stap handleiding voor de installatie van Docker met screenshots?
 
+## Stap-voor-stap handleiding voor de installatie van Docker met screenshots?
+// nog doen
 
 ## Basis docker commando’s
 deze comando maakt een image en '.' is de locatie van de dockerfile waarvan je een iamge wil van maken (in dit geval is dat de huidige map)
