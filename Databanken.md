@@ -27,6 +27,7 @@ deze comando gaat in je container, en dan kun je daar comandos ingeven.
 dit zorgt ervoor dat je naar een bepaalde database kan gaan
 2)use DbVanAlazar
 <img width="386" height="91" alt="image" src="https://github.com/user-attachments/assets/6a85b06c-3d7e-42af-83c4-ffea043ecbdc" />
+
 dit zorgt ervoor dat je een document kan aanmaken in een collectie
 3) db.movies.insertOne({key: "value", key: value})
 <img width="1914" height="209" alt="image" src="https://github.com/user-attachments/assets/1b5c478c-8cc6-43a9-b498-46fe53f9fd54" />
@@ -65,8 +66,9 @@ je kunt met deze comando een backup maken van je database in de backupBestandsna
 docker exec <containerNaam> sh -c 'mongodump --archive' > <backupBestandsnaam>
 ```
 deze comando zet je backup terug in de database
+```bash
 docker exec -i <containerNaam> sh -c 'mongorestore --archive' < <backupBestandsnaam>
-
+```
 ## schaalbaarheid
 schaalbaarheid is het vermogen om te groeien samen met de groeiende vraag
 en mongoDB heeft 2 manieren om een goede schaalbaarheid te hebben: er is verticaal schalen en horizontaal schalen. verticaal schalen is het sterker maken van je server door hardware toe te voegen en horizintaal schalen is het verspreiden van je data door meerdere servers
