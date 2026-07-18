@@ -1,5 +1,5 @@
 # Inleiding tot MongoDB
-MongoDB is een NoSQL database waarbij de gegevens niet worden opgeslagen in tabellen en rijen maar in BSON documenten. BSON lijkt hard op JSON. in mongoDB is een document ook vergelijkbaar met een rij. en een een groep docuementen(ook wel collection genoemd) is vergelijkbaar met een tabel.
+MongoDB is een NoSQL database waarbij de gegevens niet worden opgeslagen in tabellen en rijen maar in BSON documenten. BSON lijkt hard op JSON. in mongoDB is een document ook vergelijkbaar met een rij. en een groep docuementen(ook wel collection genoemd) is vergelijkbaar met een tabel.
 
 NoSQL databases hebben verschillende voordelen: Met NoSQL-databases kan je ongestructureerde of semi-gestructureerde gegevens opslaan 
 en je hebt geen vooraf gedefinieerd schema nodig.
@@ -37,7 +37,7 @@ dit toont alle documenten in een collectie
 hiermee kun je een document zoeken uit je collectie door een key en de bijbehorende value te geven van de gezochte document
 5)db.movies.find({keyname: "valuename"})
 <img width="938" height="329" alt="image" src="https://github.com/user-attachments/assets/b8f0c82f-4c8a-4fa2-a043-4a50e9c1c408" />
-hiermee kun je 
+hiermee kun je alle draaiende containers zien
 6) docker ps
 <img width="1919" height="540" alt="image" src="https://github.com/user-attachments/assets/93ea5ea9-ee29-4289-b9b7-f9b1fda59e27" />
 hiermee kun je containers zoals de mongodb containers stoppen en starten
