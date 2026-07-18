@@ -3,25 +3,25 @@ MongoDB is een NoSQL database waarbij de gegevens niet worden opgeslagen in tabe
 
 NoSQL databases hebben verschillende voordelen: Met NoSQL-databases kan je ongestructureerde of semi-gestructureerde gegevens opslaan 
 en je hebt geen vooraf gedefinieerd schema nodig.
-en NoSQL databanken kunenn data verdelen over verschillende servers(dit heet distributed architectures) waardoor ze enorme hoeveelheden gegevens kunnen verwerken.
-en een andere voordeel van NoSQL databases is dat er NoSQL databases zijn die geoptimaliseerd zijn voor specifieke datamodellen waardoor bepaalde aplicaties snelheids- en prestatievoordelen krijgen.
+en NoSQL databanken kunnen data verdelen over verschillende servers(dit heet distributed architectures) waardoor ze enorme hoeveelheden gegevens kunnen verwerken.
+en een andere voordeel van NoSQL databases is dat er NoSQL databases zijn die geoptimaliseerd zijn voor specifieke datamodellen waardoor bepaalde applicaties snelheids- en prestatievoordelen krijgen.
 
 ## toepassingen van mongoDB:
-MongoDB word gebruikt voor verschillende dingen: gaming, artificial intelligence, mobiele apps en internet of things
+MongoDB wordt gebruikt voor verschillende dingen: gaming, artificial intelligence, mobiele apps en internet of things
 
 ## dit zijn instructies voor het starten van een MongoDB container met docker:
 1) open een map in visual studio en maak een docker-compose.yml file aan. 
 <img width="1919" height="1013" alt="image" src="https://github.com/user-attachments/assets/fc506854-8ab1-4a53-86a6-3c44f14900bd" />
 2) zet een docker compose code met een beheerssoftware(zoals mongo express) in de file en als je daarmee hulp nodig hebt kun je deze site bezoeken: https://blog.bonneto.ca/posts/docker-mongo/
 <img width="1919" height="1012" alt="image" src="https://github.com/user-attachments/assets/1e206933-29bc-4749-a58e-81d6bf638c97" />
-3) run de docker compose file via de terminal met deze comando:  docker-compose up -d
+3) run de docker compose file via de terminal met deze commando:  docker-compose up -d
 <img width="1919" height="510" alt="image" src="https://github.com/user-attachments/assets/c429f3ed-0778-462b-a981-881603cdba46" />
 4) en dan kun je via de url "http://localhost:8081/" dit zien
 <img width="1919" height="951" alt="image" src="https://github.com/user-attachments/assets/ce669bc4-f777-41e6-b101-2fe39ceef409" />
 
 ## dit zijn voorbeelden van docker commando's voor het beheren van een MongoDB container:
 dit zijn voorbeelden van docker commando's voor het beheren van een MongoDB container:
-deze comando gaat in je container, en dan kun je daar comandos ingeven.
+deze commando gaat in je container, en dan kun je daar commando's ingeven.
 1) docker exec -it <containernaam> mongosh --username <yourUserNam> --password <yourPassword>
 <img width="1914" height="790" alt="image" src="https://github.com/user-attachments/assets/4c9ea4ee-8bab-4756-b1ee-91bfe91700e6" />
 dit zorgt ervoor dat je naar een bepaalde database kan gaan
@@ -61,17 +61,17 @@ hiermee kun je containers zoals de mongodb containers stoppen en starten
 
 # Beheer
 ## backup
-je kunt met deze comando een backup maken van je database in de backupBestandsnaam die je doorgeeft.
+je kunt met deze commando een backup maken van je database in de backupBestandsnaam die je doorgeeft.
 ```bash
 docker exec <containerNaam> sh -c 'mongodump --archive' > <backupBestandsnaam>
 ```
-deze comando zet je backup terug in de database
+deze commando zet je backup terug in de database
 ```bash
 docker exec -i <containerNaam> sh -c 'mongorestore --archive' < <backupBestandsnaam>
 ```
 ## schaalbaarheid
 schaalbaarheid is het vermogen om te groeien samen met de groeiende vraag
-en mongoDB heeft 2 manieren om een goede schaalbaarheid te hebben: er is verticaal schalen en horizontaal schalen. verticaal schalen is het sterker maken van je server door hardware toe te voegen en horizintaal schalen is het verspreiden van je data door meerdere servers
+en mongoDB heeft 2 manieren om een goede schaalbaarheid te hebben: er is verticaal schalen en horizontaal schalen. verticaal schalen is het sterker maken van je server door hardware toe te voegen en horizontaal schalen is het verspreiden van je data door meerdere servers
 
 ## docker volumes 
-als je je container verwijderd, verwijder je ook alle data die erin zat zoals de data in je data base. daarom moet je volumes gebruiken voor je data op te slaan zelfs als je je container verwijderd.
+als je je container verwijdert, verwijder je ook alle data die erin zat zoals de data in je data base. daarom moet je volumes gebruiken voor je data op te slaan zelfs als je je container verwijdert.
