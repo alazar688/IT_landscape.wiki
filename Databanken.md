@@ -26,7 +26,7 @@ deze comando gaat in je container, en dan kun je daar comandos ingeven.
 <img width="1914" height="790" alt="image" src="https://github.com/user-attachments/assets/4c9ea4ee-8bab-4756-b1ee-91bfe91700e6" />
 dit zorgt ervoor dat je naar een bepaalde database kan gaan
 2)use DbVanAlazar
-<img width="386" height="91" alt="image" src="https://github.com/user-attachments/assets/6a85b06c-3d7e-42af-83c4-ffea043ecbdc" />
+<img width="2000" height="91" alt="image" src="https://github.com/user-attachments/assets/6a85b06c-3d7e-42af-83c4-ffea043ecbdc" />
 
 dit zorgt ervoor dat je een document kan aanmaken in een collectie
 3) db.movies.insertOne({key: "value", key: value})
