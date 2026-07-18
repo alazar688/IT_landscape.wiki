@@ -1,24 +1,24 @@
 
 # docker
 ## wat is docker beknopt?
-het is een platform voor het bouwen, delen en uitvoeren van containers. en containers zijn images die draaien en geisoleerd zijn. 
+het is een platform voor het bouwen, delen en uitvoeren van containers. en containers zijn images die draaien en geïsoleerd zijn. 
 
-## waarom word het gebruikt?
-docker word gebruikt voor verschillende redenen. het zorgt ervoor dat je aplicaties kan gebruiken op verschillende apparaten door images te delen. docker is ook gebruikt omdat het minder van de computer gebruikt dan een virtual machine.
+## waarom wordt het gebruikt?
+docker wordt gebruikt voor verschillende redenen. het zorgt ervoor dat je applicaties kan gebruiken op verschillende apparaten door images te delen. docker is ook gebruikt omdat het minder van de computer gebruikt dan een virtual machine.
 
 ## geschiedenis van docker?
 docker werd gemaakt door Solomon Hykes in Frankrijk bij een bedrijf genaamd dotCloud. docker werd dan gelanceerd in maart 2013. en het was een heel groot succes dus het bedrijf dotCloud werd hernoemd naar Docker inc in oktober 2013.
 
 ## huidige toepassingen?
-docker word gebruikt op verschillende plekken zoals onderwijs voor studenten die het leren. het word ook gebruikt in machine learning, game servers en Internet of Things 
+docker wordt gebruikt op verschillende plekken zoals onderwijs voor studenten die het leren. het wordt ook gebruikt in machine learning, game servers en Internet of Things 
 
 ## Stap-voor-stap handleiding voor de installatie van Docker met screenshots?
 // nog doen
 
 ## Basis docker commando’s
-deze comando maakt een image en '.' is de locatie van de dockerfile waarvan je een iamge wil van maken (in dit geval is dat de huidige map)
+deze commando maakt een image en '.' is de locatie van de dockerfile waarvan je een image wil van maken (in dit geval is dat de huidige map)
 ```bash
-docker build –t <imageName> .
+docker build -t <imageName> .
 ```
 dit geeft je een overzicht van alle containers die runnen(dit gebruik je als je een container_id wil weten)
 ```bash
@@ -26,17 +26,17 @@ docker ps
 ```
 dit geeft je een overzicht van alle containers (dus ook de gene die niet runnen)
 ```bash
-docker ps –all
+docker ps --all
 ```
 dit stopt de container met de doorgegeven container id
 ```bash
 docker stop <container_id>
 ```
-dit verwijderd de container met de doorgegeven container id (maar de container mag niet draaien)
+dit verwijdert de container met de doorgegeven container id (maar de container mag niet draaien)
 ```bash
 docker rm <container_id> 
 ```
-dit stopt en verwijderd de container
+dit stopt en verwijdert de container
 ```bash
 docker rm –f <container_id>
 ```
@@ -48,7 +48,7 @@ dit download een image van Docker Hub naar je computer
 ```bash
 docker pull <imageName>
 ```
-dit zoekt voor image op dockerhub maar het dauwload het niet
+dit zoekt voor image op dockerhub maar het download het niet
 ```bash
 docker search <image_name>
 ```
@@ -60,7 +60,7 @@ hiermee log je in op Dockerhub
 ```bash
 docker login –u <username>
 ```
-'docker exec' zorgt ervoor dat je kan werken in een container door comandos te gebruiken dus deze comando toont de inhoud van file.txt dat zich bevind in de container
+'docker exec' zorgt ervoor dat je kan werken in een container door commando's te gebruiken dus deze commando toont de inhoud van file.txt dat zich bevind in de container
 ```bash
 docker exec <container_id> cat /file.txt
 ```
@@ -78,7 +78,7 @@ docker run -p <host_port>:<container_port> <image_name>
 ```
 
 
-## dit is hoe die comando's kunnen eruit zien in de terminal:
+## dit is hoe die commando's kunnen eruit zien in de terminal:
 ```bash
 docker ps
 ```
@@ -105,31 +105,31 @@ docker search <image_name>
 
 # Dockerfile
 ## wat is een dockerfile?
-een dockerfile is een tekstbestand waar een aplicaties en hun dependencies(de dingen die je aplicatie nodig heeft om te werken) inzit.
+een dockerfile is een tekstbestand waar een applicatie en hun dependencies(de dingen die je applicatie nodig heeft om te werken) inzit.
 
-## dit is een voorbeeld van een docker file met uitleg bij elke regel:
+## dit is een voorbeeld van een Docker file met uitleg bij elke regel:
 ```bash
-# dit is de iamge die de container gaat gebruiken en de 3.9-slim is de versie van de iamge
+# dit is de image die de container gaat gebruiken en de 3.9-slim is de versie van de image
 FROM python:3.9-slim
 
 # dit is een werk map die je aanmaakt in de container
 WORKDIR /app
 
-# hier kopieer de inhoud van de app.py file en plaatst het in de werkmap
+# hier kopieer je de inhoud van de app.py file en plaatst het in de werkmap
 COPY app.py .
 
-# dit is het stuk dat als eerste word gelezen als d econtainer opstart
+# dit is het stuk dat als eerste word uitgevoerd als de container opstart met commando docker run <naamVanDeImage>
 CMD ["python", "app.py"]
 ```
 
 
 # Docker Compose
 ## wat is Docker Compose is en waarvoor wordt het gebruikt?
-een dockercompose is een tool waarmee je meerdere containers teglijk kunt beheren via 1 YAML-configuratiebestand. dit is handig omdat aplictaties meerdere containers teglijk gebruiken. elke container in een docker compose heet een service en de verzameling van al die services heet een stack.
-dus docker compose word gebruikt voor aplicaties die meerdre containers gebruiken zodat je die makkelijk gebruiken op elke aparaat.
+een dockercompose is een tool waarmee je meerdere containers tegelijk kunt beheren via 1 YAML-configuratiebestand. dit is handig omdat de applicaties meerdere containers tegelijk gebruiken. elke container in een docker compose heet een service en de verzameling van al die services heet een stack.
+dus docker compose wordt gebruikt voor applicaties die meerdere containers gebruiken zodat je die makkelijk kan gebruiken op elke apparaat.
 
 ## dit is een voorbeeld van een Docker Compose bestand:
-de drupal service in dit dockercompose bestand start een CMS website op. CMS dat is software waar je makkleijk een sites kan mee maken. en de postgres service is de database waar alles word in opgeslagen.
+de drupal service in dit dockercompose bestand start een CMS website op. CMS is software waar je makkelijk sites kan mee maken. en de postgres service is de database waar alles word in opgeslagen.
 ```bash
 services:
 
