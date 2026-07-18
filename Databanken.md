@@ -61,8 +61,9 @@ hiermee kun je containers zoals de mongodb containers stoppen en starten
 # Beheer
 ## backup
 je kunt met deze comando een backup maken van je database in de backupBestandsnaam die je doorgeeft.
+```bash
 docker exec <containerNaam> sh -c 'mongodump --archive' > <backupBestandsnaam>
-
+```
 deze comando zet je backup terug in de database
 docker exec -i <containerNaam> sh -c 'mongorestore --archive' < <backupBestandsnaam>
 
