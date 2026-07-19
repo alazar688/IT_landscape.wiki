@@ -11,9 +11,9 @@ MongoDB wordt gebruikt voor verschillende dingen: gaming, artificial intelligenc
 
 ## dit zijn instructies voor het starten van een MongoDB container met docker:
 1) open een map in visual studio en maak een docker-compose.yml file aan. 
-<img width="1919" height="1013" alt="image" src="https://github.com/user-attachments/assets/fc506854-8ab1-4a53-86a6-3c44f14900bd" />
+<img width="1919" height="900" alt="image" src="https://github.com/user-attachments/assets/fc506854-8ab1-4a53-86a6-3c44f14900bd" />
 2) zet een docker compose code met een beheerssoftware(zoals mongo express) in de file en als je daarmee hulp nodig hebt kun je deze site bezoeken: https://blog.bonneto.ca/posts/docker-mongo/
-<img width="1919" height="1012" alt="image" src="https://github.com/user-attachments/assets/1e206933-29bc-4749-a58e-81d6bf638c97" />
+<img width="1919" height="900" alt="image" src="https://github.com/user-attachments/assets/1e206933-29bc-4749-a58e-81d6bf638c97" />
 3) run de docker compose file via de terminal met deze commando:  docker-compose up -d
 <img width="1919" height="510" alt="image" src="https://github.com/user-attachments/assets/c429f3ed-0778-462b-a981-881603cdba46" />
 4) en dan kun je via de url "http://localhost:8081/" dit zien
