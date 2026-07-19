@@ -1,8 +1,8 @@
 # Inleiding tot mijn CMS:
-ik heb gekozen voor Drupal omdat het niet heel moeilijk is maar je kunt er goede website mee maken
+ik heb gekozen voor Drupal omdat ik het niet heel moeilijk vind. Het is flexibel en  je kunt er goede websites mee maken.
 
 in Drupal heb je verschillende belangerijke concepten: in Drupal heb je steeds een editor boven je tekst vak om je tekst te editen. je kunt de talen javascript(voor interactie), css(voor stijlen) en twig gebruiken. en drupal is geschreven in PHP.
-website die Drupel gebruiken zijn: University of Oxford, UNESCO en UNICEF 
+websites die Drupel gebruiken zijn: University of Oxford, UNESCO en UNICEF 
 
 # Drupal Opstart-instructies:
 stap 1) een docker-compose.yaml file maken in Visual studio.
