@@ -13,7 +13,15 @@ docker werd gemaakt door Solomon Hykes in Frankrijk bij een bedrijf genaamd dotC
 docker wordt gebruikt op verschillende plekken zoals onderwijs voor studenten die het leren. het wordt ook gebruikt in machine learning, game servers en Internet of Things 
 
 ## Stap-voor-stap handleiding voor de installatie van Docker met screenshots?
-// nog doen
+typ dit in powershell voor :
+```bash
+wsl --install
+```
+en dan moet je een gebruikersnaam en wachtwoord invullen:
+<img width="915" height="415" alt="image" src="https://github.com/user-attachments/assets/bec21c4b-21cb-4c6a-b730-ff88ae70a4a4" />
+
+
+
 
 ## Basis docker commando’s
 deze commando maakt een image en '.' is de locatie van de dockerfile waarvan je een image wil van maken (in dit geval is dat de huidige map)
