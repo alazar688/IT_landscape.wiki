@@ -38,7 +38,7 @@ voor meer informatie:
 # je kunt de pipeline testen door een aanpassing te maken in je main
 je kunt bijvoorbeeld een readme toevoegen:
 klik op add a readme
-<img width="1909" height="891" alt="image" src="https://github.com/user-attachments/assets/28bf2caf-6cc3-4ba0-811e-83560ed58fdf" />
+<img width="1909" height="790" alt="image" src="https://github.com/user-attachments/assets/28bf2caf-6cc3-4ba0-811e-83560ed58fdf" />
 na het toevoegen kun je bij actions zien dat het gelukt is 
 <img width="955" height="440" alt="image" src="https://github.com/user-attachments/assets/e486cc85-27fe-4393-ad0c-a3e6d74e6759" />
 
