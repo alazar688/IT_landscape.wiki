@@ -20,6 +20,14 @@ wsl --install
 en dan moet je een gebruikersnaam en wachtwoord invullen:
 <img width="915" height="415" alt="image" src="https://github.com/user-attachments/assets/bec21c4b-21cb-4c6a-b730-ff88ae70a4a4" />
 
+en dan moet je je computer terug opnieuw opstarten(het kan zijn dat je heel lang moet wachten voor dat je je computer terug kan gebruiken)
+
+voor docker te installeren ga naar deze website(voor Windows klik op [Docker Desktop for Windows - x86_64]): https://docs.docker.com/desktop/setup/install/windows-install
+
+daarna krijg dit scherm en klik je gewoon op ok
+<img width="955" height="448" alt="image" src="https://github.com/user-attachments/assets/d8bcd694-43dc-4e23-a0e3-c5cf703f6869" />
+en dan klik je op close and restart
+<img width="529" height="365" alt="image" src="https://github.com/user-attachments/assets/5b4ebfd6-2521-43a9-95a1-5ed9942e4a0f" />
 
 
 
