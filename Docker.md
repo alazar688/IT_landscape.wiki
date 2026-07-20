@@ -29,6 +29,9 @@ daarna krijg dit scherm en klik je gewoon op ok
 en dan klik je op close and restart zodat je computer herstart
 <img width="950" height="450" alt="image" src="https://github.com/user-attachments/assets/5b4ebfd6-2521-43a9-95a1-5ed9942e4a0f" />
 
+als je dan docker opent dan zie je dit en moet je op accept drukken en dan kun je inloggen in het volgende scherm
+<img width="1915" height="885" alt="image" src="https://github.com/user-attachments/assets/ffe0c13a-f88c-4049-b724-610728b46b2e" />
+
 
 
 ## Basis docker commando’s
