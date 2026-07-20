@@ -27,7 +27,7 @@ voor docker te installeren ga naar deze website(voor Windows klik op [Docker Des
 daarna krijg dit scherm en klik je gewoon op ok
 <img width="955" height="448" alt="image" src="https://github.com/user-attachments/assets/d8bcd694-43dc-4e23-a0e3-c5cf703f6869" />
 en dan klik je op close and restart zodat je computer herstart
-<img width="950" height="400" alt="image" src="https://github.com/user-attachments/assets/5b4ebfd6-2521-43a9-95a1-5ed9942e4a0f" />
+<img width="950" height="450" alt="image" src="https://github.com/user-attachments/assets/5b4ebfd6-2521-43a9-95a1-5ed9942e4a0f" />
 
 
 
